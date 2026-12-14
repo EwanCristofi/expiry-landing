@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://expiry.fr/sitemap.xml
+# Site vitrine public (expiry.fr). L'application authentifiée est sur https://app.expiry.fr
+Sitemap: https://www.expiry.fr/sitemap.xml
